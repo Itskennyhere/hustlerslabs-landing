@@ -7,10 +7,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   <link rel="icon" href="/favicon.ico" sizes="any"/>
   <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
-  <style>
-  @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+  <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin/>
+<style>
+  /* Self-hosted fonts */
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/dm-mono-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-mono-500.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300 500; font-display: swap; src: url('/fonts/dm-sans.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 300; font-display: swap; src: url('/fonts/dm-sans-italic-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  .ti { display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em; line-height: 1; vertical-align: -0.125em; flex-shrink: 0; }
+  .ti svg { display: block; width: 1em; height: 1em; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; background: #fff; color: #0a0a0a; overflow-x: hidden; }
@@ -96,7 +103,7 @@
   <div class="blog-count">5 articles</div>
   <div class="blog-grid">
     <a href="/blog/is-x-still-the-best-place-for-web3-awareness-2026" class="blog-card">
-      <div class="blog-thumb"><img src="/images/article1-banner-v4-1200x630.jpg" alt="Is X Still the Best Place for Web3 Awareness in 2026?"/></div>
+      <div class="blog-thumb"><img src="/images/thumbs/article1-banner-v4-1200x630-800.webp" alt="Is X Still the Best Place for Web3 Awareness in 2026?"/></div>
       <div class="blog-body">
         <div class="blog-meta">X / Distribution <span class="blog-dot"></span> 8 min read <span class="blog-dot"></span> November 2026</div>
         <div class="blog-title">Is X Still the Best Place for Web3 Awareness in 2026?</div>
@@ -105,7 +112,7 @@
       </div>
     </a>
     <a href="/blog/why-most-kol-campaigns-burn-the-budget" class="blog-card">
-      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/kol-banner-v4-1200x630.jpg" alt="Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/thumbs/kol-banner-v4-1200x630-800.webp" alt="Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind"/></div>
       <div class="blog-body">
         <div class="blog-meta">KOL / Distribution <span class="blog-dot"></span> 5 min read <span class="blog-dot"></span> October 2026</div>
         <div class="blog-title">Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind</div>
@@ -114,7 +121,7 @@
       </div>
     </a>
     <a href="/blog/why-most-web3-projects-fail-at-distribution" class="blog-card">
-      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/article-1-9614358e.jpg" alt="Why Most Web3 Projects Fail at Distribution Before They Fail at Product"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/thumbs/article-1-9614358e-800.webp" alt="Why Most Web3 Projects Fail at Distribution Before They Fail at Product"/></div>
       <div class="blog-body">
         <div class="blog-meta">Growth / Strategy <span class="blog-dot"></span> 7 min read <span class="blog-dot"></span> May 2026</div>
         <div class="blog-title">Why Most Web3 Projects Fail at Distribution Before They Fail at Product</div>
@@ -123,7 +130,7 @@
       </div>
     </a>
     <a href="/blog/the-anatomy-of-a-web3-community-that-actually-retains" class="blog-card">
-      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/article-2-49106053.jpg" alt="The Anatomy of a Web3 Community That Actually Retains"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/thumbs/article-2-49106053-800.webp" alt="The Anatomy of a Web3 Community That Actually Retains"/></div>
       <div class="blog-body">
         <div class="blog-meta">Community <span class="blog-dot"></span> 6 min read <span class="blog-dot"></span> May 2026</div>
         <div class="blog-title">The Anatomy of a Web3 Community That Actually Retains</div>
@@ -132,7 +139,7 @@
       </div>
     </a>
     <a href="/blog/how-to-position-your-project-so-it-does-not-sound-like-every-other-one" class="blog-card">
-      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/article-3-3bc5a623.jpg" alt="How to Position Your Project So It Does Not Sound Like Every Other One"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/thumbs/article-3-3bc5a623-800.webp" alt="How to Position Your Project So It Does Not Sound Like Every Other One"/></div>
       <div class="blog-body">
         <div class="blog-meta">Branding <span class="blog-dot"></span> 5 min read <span class="blog-dot"></span> May 2026</div>
         <div class="blog-title">How to Position Your Project So It Does Not Sound Like Every Other One</div>
