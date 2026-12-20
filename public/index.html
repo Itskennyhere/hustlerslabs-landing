@@ -10,12 +10,17 @@
   <meta name="description" content="We help Web3 founders and startups grow faster with strategy, execution, and community." />
   <meta property="og:title" content="Hustlers Labs | Web3 Growth & Marketing" />
   <meta property="og:description" content="Built by hustlers, for hustlers. Web3 growth experts." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
-  <style>
+  <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin/>
+<style>
+  /* Self-hosted fonts */
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/dm-mono-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-mono-500.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300 500; font-display: swap; src: url('/fonts/dm-sans.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 300; font-display: swap; src: url('/fonts/dm-sans-italic-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  .ti { display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em; line-height: 1; vertical-align: -0.125em; flex-shrink: 0; }
+  .ti svg { display: block; width: 1em; height: 1em; }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     html { scroll-behavior: smooth; }
@@ -908,7 +913,7 @@
       <p class="hl-hero-sub">Embedded operators for Web3 teams.</p>
       <p>More than marketing. We act as an execution layer for Web3 teams needing speed, strategy, and distribution.</p>
       <a href="https://calendly.com/hustlerslabs/30min" class="hl-hero-cta" target="_blank" rel="noopener">
-        <i class="ti ti-calendar"></i>
+        <i class="ti ti-calendar" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12" /><path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h16" /></svg></i>
         Let's map your growth gaps
       </a>
     </div>
@@ -969,7 +974,7 @@
             <div class="hl-service-desc">We map your positioning, define the narrative, and plan distribution before you go live.</div>
           </div>
         </div>
-        <i class="ti ti-arrow-right" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"></i>
+        <i class="ti ti-arrow-right" aria-hidden="true" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></i>
       </div>
       <div class="hl-service-row">
         <div class="hl-service-left">
@@ -979,7 +984,7 @@
             <div class="hl-service-desc">We build and run communities that grow organically. Real members, real conversations, real retention.</div>
           </div>
         </div>
-        <i class="ti ti-arrow-right" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"></i>
+        <i class="ti ti-arrow-right" aria-hidden="true" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></i>
       </div>
       <div class="hl-service-row">
         <div class="hl-service-left">
@@ -989,7 +994,7 @@
             <div class="hl-service-desc">We shape your story and push it through the right channels. Consistent presence builds long-term credibility.</div>
           </div>
         </div>
-        <i class="ti ti-arrow-right" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"></i>
+        <i class="ti ti-arrow-right" aria-hidden="true" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></i>
       </div>
       <div class="hl-service-row">
         <div class="hl-service-left">
@@ -999,7 +1004,7 @@
             <div class="hl-service-desc">We connect you to the right people across the ecosystem. Builders, investors, creators, and protocols worth knowing.</div>
           </div>
         </div>
-        <i class="ti ti-arrow-right" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"></i>
+        <i class="ti ti-arrow-right" aria-hidden="true" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></i>
       </div>
       <div class="hl-service-row">
         <div class="hl-service-left">
@@ -1009,7 +1014,7 @@
             <div class="hl-service-desc">Direct access to operators who have built and grown Web3 projects. We work alongside you, not above you.</div>
           </div>
         </div>
-        <i class="ti ti-arrow-right" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"></i>
+        <i class="ti ti-arrow-right" aria-hidden="true" style="font-size:15px; color:#ddd; margin-top:3px; flex-shrink:0;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></svg></i>
       </div>
     </div>
   </section>
@@ -1048,7 +1053,7 @@
     <div class="hl-section-label">From the lab</div>
     <div class="hl-blog-grid">
       <a href="/blog/is-x-still-the-best-place-for-web3-awareness-2026" class="hl-blog-card">
-        <div class="hl-blog-thumb"><img loading="lazy" src="/images/article1-banner-v4-1200x630.jpg" alt="Is X Still the Best Place for Web3 Awareness in 2026?" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
+        <div class="hl-blog-thumb"><img loading="lazy" src="/images/thumbs/article1-banner-v4-1200x630-800.webp" alt="Is X Still the Best Place for Web3 Awareness in 2026?" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
         <div class="hl-blog-body">
           <div class="hl-blog-meta"><span class="hl-blog-meta-dot"></span>X / Distribution · 8 min read</div>
           <div class="hl-blog-title">Is X Still the Best Place for Web3 Awareness in 2026?</div>
@@ -1057,7 +1062,7 @@
         </div>
       </a>
       <a href="/blog/why-most-kol-campaigns-burn-the-budget" class="hl-blog-card">
-        <div class="hl-blog-thumb"><img loading="lazy" src="/images/kol-banner-v4-1200x630.jpg" alt="Why Most KOL Campaigns Burn the Budget" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
+        <div class="hl-blog-thumb"><img loading="lazy" src="/images/thumbs/kol-banner-v4-1200x630-800.webp" alt="Why Most KOL Campaigns Burn the Budget" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
         <div class="hl-blog-body">
           <div class="hl-blog-meta"><span class="hl-blog-meta-dot"></span>KOL / Distribution · 5 min read</div>
           <div class="hl-blog-title">Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind.</div>
@@ -1066,7 +1071,7 @@
         </div>
       </a>
       <a href="/blog/why-most-web3-projects-fail-at-distribution" class="hl-blog-card">
-        <div class="hl-blog-thumb"><img loading="lazy" src="/images/article-1-9614358e.jpg" alt="Article 1" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
+        <div class="hl-blog-thumb"><img loading="lazy" src="/images/thumbs/article-1-9614358e-800.webp" alt="Article 1" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
         <div class="hl-blog-body">
           <div class="hl-blog-meta"><span class="hl-blog-meta-dot"></span>Growth / Strategy · 7 min read</div>
           <div class="hl-blog-title">Why Most Web3 Projects Fail at Distribution Before They Fail at Product.</div>
@@ -1075,7 +1080,7 @@
         </div>
       </a>
       <a href="/blog/the-anatomy-of-a-web3-community-that-actually-retains" class="hl-blog-card">
-        <div class="hl-blog-thumb"><img loading="lazy" src="/images/article-2-49106053.jpg" alt="Article 2" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
+        <div class="hl-blog-thumb"><img loading="lazy" src="/images/thumbs/article-2-49106053-800.webp" alt="Article 2" style="width:100%;height:100%;object-fit:cover;display:block;"/></div>
         <div class="hl-blog-body">
           <div class="hl-blog-meta"><span class="hl-blog-meta-dot"></span>Community · 6 min read</div>
           <div class="hl-blog-title">The Anatomy of a Web3 Community That Actually Retains.</div>
@@ -1096,15 +1101,15 @@
     </div>
     <div class="hl-contact-right">
       <a href="https://calendly.com/hustlerslabs/30min" class="hl-contact-link primary" target="_blank" rel="noopener">
-        <i class="ti ti-calendar"></i>
+        <i class="ti ti-calendar" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12" /><path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h16" /></svg></i>
         Let's talk
       </a>
       <a href="https://x.com/HustlersLabs" class="hl-contact-link" target="_blank" rel="noopener">
-        <i class="ti ti-brand-x"></i>
+        <i class="ti ti-brand-x" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4l11.733 16h4.267l-11.733 -16l-4.267 0" /><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" /></svg></i>
         X / Twitter
       </a>
       <span class="hl-contact-link" style="cursor:default;opacity:0.45;pointer-events:none;">
-        <i class="ti ti-brand-telegram"></i>
+        <i class="ti ti-brand-telegram" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4" /></svg></i>
         Telegram
       </span>
     </div>

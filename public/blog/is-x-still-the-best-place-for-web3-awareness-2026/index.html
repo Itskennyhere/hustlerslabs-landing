@@ -7,10 +7,17 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
   <link rel="icon" href="/favicon.ico" sizes="any"/>
   <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
-  <style>
-  @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+  <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin/>
+<style>
+  /* Self-hosted fonts */
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/dm-mono-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-mono-500.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300 500; font-display: swap; src: url('/fonts/dm-sans.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 300; font-display: swap; src: url('/fonts/dm-sans-italic-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  .ti { display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em; line-height: 1; vertical-align: -0.125em; flex-shrink: 0; }
+  .ti svg { display: block; width: 1em; height: 1em; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; background: #fff; color: #0a0a0a; overflow-x: hidden; }
@@ -83,6 +90,26 @@
   .share-btn:hover { opacity: 0.8; }
   .back-link { font-family: 'DM Mono', monospace; font-size: 11px; color: #bbb; text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; margin-left: auto; }
   .back-link:hover { color: #0a0a0a; }
+  /* Related reading and contact CTA */
+  .article-cta { margin-top: 3rem; padding: 2rem; border: 1px solid #e8e8e8; border-radius: 8px; }
+  .article-cta-label, .related-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #999; display: flex; align-items: center; gap: 10px; margin-bottom: 1rem; }
+  .article-cta-label::before, .related-label::before { content: ''; display: inline-block; width: 24px; height: 1px; background: #ccc; }
+  .article-cta h2 { font-size: 22px; font-weight: 300; letter-spacing: -0.02em; margin: 0 0 0.5rem; }
+  .article-cta p { font-size: 15px; color: #666; line-height: 1.7; margin: 0 0 1.25rem; }
+  .article-cta-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .article-cta-btn { font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; padding: 10px 18px; border: 1px solid #0a0a0a; border-radius: 4px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: background 0.15s, color 0.15s; }
+  .article-cta-btn.primary { background: #0a0a0a; color: #fff; }
+  .article-cta-btn.primary:hover { opacity: 0.85; }
+  .article-cta-btn.secondary { color: #0a0a0a; }
+  .article-cta-btn.secondary:hover { background: #0a0a0a; color: #fff; }
+  .related-posts { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #f0f0f0; }
+  .related-posts ul { list-style: none; margin: 0; padding: 0; }
+  .related-posts li { border-bottom: 1px solid #f0f0f0; }
+  .related-posts li:last-child { border-bottom: none; }
+  .related-posts a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 0.9rem 0; color: #0a0a0a; text-decoration: none; font-size: 16px; font-weight: 400; line-height: 1.5; }
+  .related-posts a:hover { color: #555; }
+  .related-posts .related-arrow { font-family: 'DM Mono', monospace; color: #bbb; flex-shrink: 0; }
+  @media (max-width: 600px) { .article-cta { padding: 1.5rem; } }
 </style>
   <meta name="description" content="X still captures ~42% of crypto social time in 2026. Here&#x27;s what the data shows, what it hides, and how X fits with Telegram, Discord, and YouTube." />
   <link rel="canonical" href="https://www.hustlerslabs.com/blog/is-x-still-the-best-place-for-web3-awareness-2026" />
@@ -246,13 +273,30 @@
 <li>Are your KOLs chosen for audience trust, or for the biggest number in the bio?</li>
 </ul>
 <p>Yes, keep posting on X. It is still the loudest room in crypto. Just make sure the people who walk in have somewhere to go.</p>
-<p>Next up: why running your marketing on X alone keeps failing, and what the teams that last do instead.</p>
+<p>If you are leaning on KOLs to get that awareness, our piece on <a href="/blog/why-most-kol-campaigns-burn-the-budget">why most KOL campaigns burn the budget</a> covers how to pick voices for fit and spread the effort over time.</p>
 <p>If you are leaning on KOLs for awareness, tools that audit creator audiences for bot rates and engagement quality can help here. Hustlers Labs offers a free KOL Audit for exactly that.</p>
     </div>
 
+    <aside class="article-cta" aria-labelledby="cta-heading">
+      <div class="article-cta-label">Work with us</div>
+      <h2 id="cta-heading">Want a second pair of eyes on your growth?</h2>
+      <p>If you are planning your next launch or reviewing what is already running, we are happy to talk it through. No pitch deck, just an honest conversation.</p>
+      <div class="article-cta-actions">
+        <a href="https://calendly.com/hustlerslabs/30min" class="article-cta-btn primary" target="_blank" rel="noopener">Book a 30 min call &#8599;</a>
+        <a href="/#contact" class="article-cta-btn secondary">Contact us</a>
+      </div>
+    </aside>
+    <nav class="related-posts" aria-labelledby="related-heading">
+      <h2 class="related-label" id="related-heading">Related reading</h2>
+      <ul>
+      <li><a href="/blog/why-most-kol-campaigns-burn-the-budget"><span>Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind</span><span class="related-arrow" aria-hidden="true">&#8594;</span></a></li>
+      <li><a href="/blog/why-most-web3-projects-fail-at-distribution"><span>Why Most Web3 Projects Fail at Distribution Before They Fail at Product</span><span class="related-arrow" aria-hidden="true">&#8594;</span></a></li>
+      <li><a href="/blog/the-anatomy-of-a-web3-community-that-actually-retains"><span>The Anatomy of a Web3 Community That Actually Retains</span><span class="related-arrow" aria-hidden="true">&#8594;</span></a></li>
+      </ul>
+    </nav>
     <div class="article-footer">
-      <button class="like-btn" id="like-btn"><i class="ti ti-heart"></i> <span id="like-count">0</span> Likes</button>
-      <button class="share-btn" id="share-btn"><i class="ti ti-brand-x"></i> Share on X</button>
+      <button class="like-btn" id="like-btn"><i class="ti ti-heart" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /></svg></i> <span id="like-count">0</span> Likes</button>
+      <button class="share-btn" id="share-btn"><i class="ti ti-brand-x" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4l11.733 16h4.267l-11.733 -16l-4.267 0" /><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" /></svg></i> Share on X</button>
       <a href="/blog" class="back-link">← All articles</a>
     </div>
   </div>
