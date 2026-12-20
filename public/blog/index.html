@@ -4,6 +4,10 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Blog | Hustlers Labs</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin/>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
   <style>
   @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
@@ -34,7 +38,7 @@
   .blog-header { padding: 2.5rem 3rem 1.5rem; border-bottom: 1px solid #e8e8e8; }
   .blog-header-tag { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #999; display: flex; align-items: center; gap: 10px; }
   .blog-header-tag::before { content: ''; display: inline-block; width: 24px; height: 1px; background: #ccc; }
-  .blog-header h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 300; letter-spacing: -0.025em; line-height: 1.15; }
+  h1.blog-header-tag { font-size: 11px; font-weight: 400; letter-spacing: 0.12em; line-height: normal; }
   .blog-header p { font-size: 15px; color: #888; margin-top: 1rem; max-width: 460px; line-height: 1.7; }
   .blog-grid { padding: 0 3rem 3rem; display: flex; flex-direction: column; }
   .blog-card { display: flex; align-items: stretch; gap: 0; border-bottom: 1px solid #f0f0f0; text-decoration: none; padding: 2rem 0; transition: background 0.12s; }
@@ -52,24 +56,25 @@
   .blog-count { padding: 2rem 3rem 0.5rem; font-family: 'DM Mono', monospace; font-size: 11px; color: #ccc; letter-spacing: 0.08em; }
   @media (max-width: 768px) { .blog-grid { padding: 0 1.5rem 2rem; } .blog-header { padding: 2rem 1.5rem 1.5rem; } .blog-card { flex-direction: column; } .blog-thumb { width: 100%; min-width: unset; height: 180px; } .blog-body { padding: 1rem 0 0; } }
   </style>
-  <meta name="description" content="Insights on Web3 growth, distribution, community and positioning from the Hustlers Labs team."| Hustlers Labs" />
-  <link rel="canonical" href="https://www.hustlerslabs.com/blog/" />
+  <meta name="description" content="Insights on Web3 growth, distribution, community and positioning from the Hustlers Labs team." />
+  <link rel="canonical" href="https://www.hustlerslabs.com/blog" />
   <meta property="og:title" content="Blog | Hustlers Labs" />
-  <meta property="og:description" content="Insights on Web3 growth, distribution, community and positioning from the Hustlers Labs team."| Hustlers Labs" />
+  <meta property="og:description" content="Insights on Web3 growth, distribution, community and positioning from the Hustlers Labs team." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://www.hustlerslabs.com/blog/" />
+  <meta property="og:url" content="https://www.hustlerslabs.com/blog" />
   <meta property="og:image" content="https://www.hustlerslabs.com/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Blog | Hustlers Labs" />
-  <meta name="twitter:description" content="Insights on Web3 growth, distribution, community and positioning from the Hustlers Labs team."| Hustlers Labs" />
+  <meta name="twitter:description" content="Insights on Web3 growth, distribution, community and positioning from the Hustlers Labs team." />
   <meta name="twitter:image" content="https://www.hustlerslabs.com/images/og-image.png" />
   <script defer src="/_vercel/insights/script.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Blog | Hustlers Labs","url":"https://www.hustlerslabs.com/blog","mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.hustlerslabs.com/blog/is-x-still-the-best-place-for-web3-awareness-2026","name":"Is X Still the Best Place for Web3 Awareness in 2026?"},{"@type":"ListItem","position":2,"url":"https://www.hustlerslabs.com/blog/why-most-kol-campaigns-burn-the-budget","name":"Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind"},{"@type":"ListItem","position":3,"url":"https://www.hustlerslabs.com/blog/why-most-web3-projects-fail-at-distribution","name":"Why Most Web3 Projects Fail at Distribution Before They Fail at Product"},{"@type":"ListItem","position":4,"url":"https://www.hustlerslabs.com/blog/the-anatomy-of-a-web3-community-that-actually-retains","name":"The Anatomy of a Web3 Community That Actually Retains"},{"@type":"ListItem","position":5,"url":"https://www.hustlerslabs.com/blog/how-to-position-your-project-so-it-does-not-sound-like-every-other-one","name":"How to Position Your Project So It Does Not Sound Like Every Other One"}]}}</script>
 </head>
 <body>
   <nav class="hl-nav">
-    <a href="index.html" class="hl-logo">
+    <a href="/" class="hl-logo">
       <svg width="22" height="22" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;">
         <rect x="10" y="10" width="18" height="140" rx="3" fill="#0a0a0a"/>
         <rect x="132" y="10" width="18" height="140" rx="3" fill="#0a0a0a"/>
@@ -78,15 +83,15 @@
       Hustlers<span style="color:#5BDD2F">Labs</span>
     </a>
     <ul class="hl-nav-links">
-      <li><a href="index.html#services">Services</a></li>
-      <li><a href="index.html#team">Team</a></li>
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/#team">Team</a></li>
       <li><a href="/blog">Blog</a></li>
-      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="/#contact">Contact</a></li>
     </ul>
     <a href="https://calendly.com/hustlerslabs/30min" class="hl-nav-cta" target="_blank" rel="noopener">Work with us ↗</a>
   </nav>
   <div class="blog-header">
-    <div class="blog-header-tag">From the lab</div>
+    <h1 class="blog-header-tag">From the lab</h1>
   </div>
   <div class="blog-count">5 articles</div>
   <div class="blog-grid">
@@ -100,7 +105,7 @@
       </div>
     </a>
     <a href="/blog/why-most-kol-campaigns-burn-the-budget" class="blog-card">
-      <div class="blog-thumb"><img src="/images/kol-banner-v4-1200x630.jpg" alt="Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/kol-banner-v4-1200x630.jpg" alt="Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind"/></div>
       <div class="blog-body">
         <div class="blog-meta">KOL / Distribution <span class="blog-dot"></span> 5 min read <span class="blog-dot"></span> October 2026</div>
         <div class="blog-title">Why Most KOL Campaigns Burn the Budget and Leave Nothing Behind</div>
@@ -109,7 +114,7 @@
       </div>
     </a>
     <a href="/blog/why-most-web3-projects-fail-at-distribution" class="blog-card">
-      <div class="blog-thumb"><img src="/images/article-1-9614358e.jpg" alt="Why Most Web3 Projects Fail at Distribution Before They Fail at Product"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/article-1-9614358e.jpg" alt="Why Most Web3 Projects Fail at Distribution Before They Fail at Product"/></div>
       <div class="blog-body">
         <div class="blog-meta">Growth / Strategy <span class="blog-dot"></span> 7 min read <span class="blog-dot"></span> May 2026</div>
         <div class="blog-title">Why Most Web3 Projects Fail at Distribution Before They Fail at Product</div>
@@ -118,7 +123,7 @@
       </div>
     </a>
     <a href="/blog/the-anatomy-of-a-web3-community-that-actually-retains" class="blog-card">
-      <div class="blog-thumb"><img src="/images/article-2-49106053.jpg" alt="The Anatomy of a Web3 Community That Actually Retains"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/article-2-49106053.jpg" alt="The Anatomy of a Web3 Community That Actually Retains"/></div>
       <div class="blog-body">
         <div class="blog-meta">Community <span class="blog-dot"></span> 6 min read <span class="blog-dot"></span> May 2026</div>
         <div class="blog-title">The Anatomy of a Web3 Community That Actually Retains</div>
@@ -127,7 +132,7 @@
       </div>
     </a>
     <a href="/blog/how-to-position-your-project-so-it-does-not-sound-like-every-other-one" class="blog-card">
-      <div class="blog-thumb"><img src="/images/article-3-3bc5a623.jpg" alt="How to Position Your Project So It Does Not Sound Like Every Other One"/></div>
+      <div class="blog-thumb"><img loading="lazy" decoding="async" src="/images/article-3-3bc5a623.jpg" alt="How to Position Your Project So It Does Not Sound Like Every Other One"/></div>
       <div class="blog-body">
         <div class="blog-meta">Branding <span class="blog-dot"></span> 5 min read <span class="blog-dot"></span> May 2026</div>
         <div class="blog-title">How to Position Your Project So It Does Not Sound Like Every Other One</div>
@@ -139,9 +144,9 @@
   <footer class="hl-footer">
     <div class="hl-footer-logo">2026 Hustlers Labs</div>
     <div class="hl-footer-links">
-      <a href="https://x.com/HustlersLabs" target="_blank">Twitter</a>
+      <a href="https://x.com/HustlersLabs" target="_blank" rel="noopener">Twitter</a>
       <div class="hl-footer-dot"></div>
-      <a href="https://t.me/hustlerslabs" target="_blank">Telegram</a>
+      <a href="https://t.me/hustlerslabs" target="_blank" rel="noopener">Telegram</a>
       <div class="hl-footer-dot"></div>
       <a href="/blog">Blog</a>
     </div>
