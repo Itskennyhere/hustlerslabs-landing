@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Understanding Category Entry Points: How Buying Moments Shape Brand Recall | Hustlers Labs</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"/>
+  <link rel="icon" href="/favicon.ico" sizes="any"/>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+  <link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/dm-mono-400.woff2" as="font" type="font/woff2" crossorigin/>
+<style>
+  /* Self-hosted fonts */
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/dm-mono-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-mono-400.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-mono-500.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300 500; font-display: swap; src: url('/fonts/dm-sans.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 300; font-display: swap; src: url('/fonts/dm-sans-italic-300.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  .ti { display: inline-flex; align-items: center; justify-content: center; width: 1em; height: 1em; line-height: 1; vertical-align: -0.125em; flex-shrink: 0; }
+  .ti svg { display: block; width: 1em; height: 1em; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: #fff; color: #0a0a0a; overflow-x: hidden; }
+  .hl-nav {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 3rem; border-bottom: 1px solid #e8e8e8;
+    position: sticky; top: 0; background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px); z-index: 100;
+  }
+  .hl-logo {
+    font-family: 'DM Mono', monospace; font-size: 14px; font-weight: 500;
+    letter-spacing: 0.08em; text-transform: uppercase; color: #0a0a0a;
+    text-decoration: none; display: flex; align-items: center; gap: 8px;
+  }
+  .hl-nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .hl-nav-links a { font-size: 13px; color: #666; text-decoration: none; position: relative; padding-bottom: 2px; }
+  .hl-nav-links a::after { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 1px; background: #0a0a0a; transition: width 0.2s; }
+  .hl-nav-links a:hover { color: #0a0a0a; }
+  .hl-nav-links a:hover::after { width: 100%; }
+  .hl-nav-cta {
+    font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500;
+    letter-spacing: 0.06em; text-transform: uppercase; padding: 8px 16px;
+    border: 1px solid #0a0a0a; border-radius: 4px; color: #0a0a0a;
+    text-decoration: none; transition: background 0.15s, color 0.15s;
+  }
+  .hl-nav-cta:hover { background: #0a0a0a; color: #fff; }
+  .hl-footer {
+    padding: 1.75rem 3rem; display: flex; align-items: center;
+    justify-content: space-between; border-top: 1px solid #f0f0f0; margin-top: 4rem;
+  }
+  .hl-footer-logo { font-family: 'DM Mono', monospace; font-size: 10px; color: #ccc; letter-spacing: 0.08em; text-transform: uppercase; }
+  .hl-footer-links { display: flex; gap: 1.75rem; align-items: center; }
+  .hl-footer-links a { font-family: 'DM Mono', monospace; font-size: 10px; color: #bbb; text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; }
+  .hl-footer-links a:hover { color: #0a0a0a; }
+  .hl-footer-dot { width: 3px; height: 3px; background: #ddd; border-radius: 50%; }
+
+  .article-hero { width: 100%; overflow: hidden; border-bottom: 1px solid #e8e8e8; background: #fff; line-height: 0; }
+  .article-hero img { width: 100%; height: auto; max-height: 640px; aspect-ratio: 1600 / 840; object-fit: contain; object-position: center; display: block; margin: 0 auto; }
+  .article-container { max-width: 720px; margin: 0 auto; padding: 3rem 2rem 2rem; }
+  .article-meta { font-family: 'DM Mono', monospace; font-size: 11px; color: #bbb; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 12px; }
+  .article-meta-dot { width: 3px; height: 3px; background: #0a0a0a; border-radius: 50%; display: inline-block; }
+  .article-title { font-size: clamp(26px, 4vw, 40px); font-weight: 300; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem; }
+  .article-subtitle { font-size: 17px; color: #666; line-height: 1.7; margin-bottom: 2.5rem; border-bottom: 1px solid #f0f0f0; padding-bottom: 2rem; }
+  .article-body h2 { font-size: 20px; font-weight: 500; margin: 2.5rem 0 1rem; letter-spacing: -0.01em; }
+  .article-body p { font-size: 16px; color: #333; line-height: 1.85; margin-bottom: 1.4rem; }
+  .article-body ul { margin: 0 0 1.4rem 1.5rem; }
+  .article-body ul li { font-size: 16px; color: #333; line-height: 1.85; margin-bottom: 0.5rem; }
+  .article-body blockquote { border-left: 3px solid #0a0a0a; padding: 0.75rem 1.25rem; margin: 2rem 0; background: #fafafa; font-style: italic; color: #555; font-size: 16px; line-height: 1.7; }
+  .article-footer { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #f0f0f0; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .like-btn {
+    font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.06em;
+    padding: 10px 20px; border: 1px solid #e0e0e0; border-radius: 4px;
+    background: #fff; cursor: pointer; transition: all 0.15s; display: flex; align-items: center; gap: 8px;
+  }
+  .like-btn:hover { border-color: #0a0a0a; background: #fafafa; }
+  .like-btn.liked { background: #0a0a0a; color: #fff; border-color: #0a0a0a; }
+  .share-btn {
+    font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.06em;
+    padding: 10px 20px; border: 1px solid #0a0a0a; border-radius: 4px;
+    background: #0a0a0a; color: #fff; cursor: pointer; transition: opacity 0.15s; display: flex; align-items: center; gap: 8px;
+  }
+  .share-btn:hover { opacity: 0.8; }
+  .back-link { font-family: 'DM Mono', monospace; font-size: 11px; color: #bbb; text-decoration: none; letter-spacing: 0.06em; text-transform: uppercase; margin-left: auto; }
+  .back-link:hover { color: #0a0a0a; }
+  /* Related reading and contact CTA */
+  .article-cta { margin-top: 3rem; padding: 2rem; border: 1px solid #e8e8e8; border-radius: 8px; }
+  .article-cta-label, .related-label { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: #999; display: flex; align-items: center; gap: 10px; margin-bottom: 1rem; }
+  .article-cta-label::before, .related-label::before { content: ''; display: inline-block; width: 24px; height: 1px; background: #ccc; }
+  .article-cta h2 { font-size: 22px; font-weight: 300; letter-spacing: -0.02em; margin: 0 0 0.5rem; }
+  .article-cta p { font-size: 15px; color: #666; line-height: 1.7; margin: 0 0 1.25rem; }
+  .article-cta-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .article-cta-btn { font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; padding: 10px 18px; border: 1px solid #0a0a0a; border-radius: 4px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: background 0.15s, color 0.15s; }
+  .article-cta-btn.primary { background: #0a0a0a; color: #fff; }
+  .article-cta-btn.primary:hover { opacity: 0.85; }
+  .article-cta-btn.secondary { color: #0a0a0a; }
+  .article-cta-btn.secondary:hover { background: #0a0a0a; color: #fff; }
+  .related-posts { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #f0f0f0; }
+  .related-posts ul { list-style: none; margin: 0; padding: 0; }
+  .related-posts li { border-bottom: 1px solid #f0f0f0; }
+  .related-posts li:last-child { border-bottom: none; }
+  .related-posts a { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 0.9rem 0; color: #0a0a0a; text-decoration: none; font-size: 16px; font-weight: 400; line-height: 1.5; }
+  .related-posts a:hover { color: #555; }
+  .related-posts .related-arrow { font-family: 'DM Mono', monospace; color: #bbb; flex-shrink: 0; }
+  @media (max-width: 600px) { .article-cta { padding: 1.5rem; } }
+</style>
+  <meta name="description" content="Category Entry Points are the buying moments that bring a product to mind. Learn how to find yours and check if your marketing reflects them." />
+  <link rel="canonical" href="https://www.hustlerslabs.com/blog/understanding-category-entry-points" />
+  <meta property="og:title" content="Understanding Category Entry Points: How Buying Moments Shape Brand Recall | Hustlers Labs" />
+  <meta property="og:description" content="Category Entry Points are the buying moments that bring a product to mind. Learn how to find yours and check if your marketing reflects them." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.hustlerslabs.com/blog/understanding-category-entry-points" />
+  <meta property="og:image" content="https://www.hustlerslabs.com/images/cep-banner-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Understanding Category Entry Points: How Buying Moments Shape Brand Recall" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Understanding Category Entry Points: How Buying Moments Shape Brand Recall | Hustlers Labs" />
+  <meta name="twitter:description" content="Category Entry Points are the buying moments that bring a product to mind. Learn how to find yours and check if your marketing reflects them." />
+  <meta name="twitter:image" content="https://www.hustlerslabs.com/images/cep-banner-1200x630.jpg" />
+  <meta name="twitter:image:alt" content="Understanding Category Entry Points: How Buying Moments Shape Brand Recall" />
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Understanding Category Entry Points: How Buying Moments Shape Brand Recall","description":"Category Entry Points are the buying moments that bring a product to mind. Learn how to find yours and check if your marketing reflects them.","image":["https://www.hustlerslabs.com/images/cep-banner-1200x630.jpg"],"datePublished":"2026-12-21","dateModified":"2026-12-21","author":{"@type":"Organization","name":"Hustlers Labs","url":"https://www.hustlerslabs.com/"},"publisher":{"@type":"Organization","name":"Hustlers Labs","logo":{"@type":"ImageObject","url":"https://www.hustlerslabs.com/images/og-image.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.hustlerslabs.com/blog/understanding-category-entry-points"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.hustlerslabs.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.hustlerslabs.com/blog"},{"@type":"ListItem","position":3,"name":"Understanding Category Entry Points: How Buying Moments Shape Brand Recall","item":"https://www.hustlerslabs.com/blog/understanding-category-entry-points"}]}</script>
+</head>
+<body>
+  <nav class="hl-nav">
+    <a href="/" class="hl-logo">
+      <svg width="22" height="22" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" style="flex-shrink:0;">
+        <rect x="10" y="10" width="18" height="140" rx="3" fill="#0a0a0a"/>
+        <rect x="132" y="10" width="18" height="140" rx="3" fill="#0a0a0a"/>
+        <polygon points="28,68 150,50 150,72 28,90" fill="#5BDD2F"/>
+      </svg>
+      Hustlers<span style="color:#5BDD2F">Labs</span>
+    </a>
+    <ul class="hl-nav-links">
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/#team">Team</a></li>
+      <li><a href="/blog">Blog</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+    <a href="https://calendly.com/hustlerslabs/30min" class="hl-nav-cta" target="_blank" rel="noopener">Work with us ↗</a>
+  </nav>
+  <div class="article-hero"><img src="/images/cep-banner-1600x840.jpg" alt="Understanding Category Entry Points: How Buying Moments Shape Brand Recall" width="1600" height="840" fetchpriority="high"/></div>
+  <div class="article-container">
+    <div class="article-meta">
+      Brand / Strategy
+      <span class="article-meta-dot"></span>
+      5 min read
+      <span class="article-meta-dot"></span>
+      December 2026
+    </div>
+    <h1 class="article-title">Understanding Category Entry Points: How Buying Moments Shape Brand Recall</h1>
+    <p class="article-subtitle">One thing I’ve noticed in Web3 is that when teams start putting together a marketing strategy, the first conversation usually revolves around their target audience.</p>
+
+    <div class="article-body">
+      <p>Crypto natives, retail investors, institutional players, developers or perhaps users between the ages of 25 and 45.</p>
+      <p>While understanding your audience is important, there is another question worth exploring.</p>
+      <p>What actually happens in someone’s life that makes them start looking for your product?</p>
+      <p>Knowing who your customers are and understanding why they suddenly need you are two different things.</p>
+      <p>This is where a marketing concept called Category Entry Points comes into play.</p>
+      <h2>Understanding Category Entry Points</h2>
+      <p>Category Entry Points, or CEPs, are the situations, motivations and cues that bring a particular product category to mind.</p>
+      <p>Professor Jenni Romaniuk and researchers at the Ehrenberg-Bass Institute describe CEPs as the building blocks of mental availability, which refers to how easily a brand comes to mind in a buying situation.</p>
+      <p>Think about it in everyday terms.</p>
+      <p>When you forget an anniversary, you start looking for a florist.</p>
+      <p>When your laptop breaks down, you start thinking about computer brands.</p>
+      <p>When you’re travelling overseas, you might start looking for a payment solution with better foreign exchange rates.</p>
+      <p>You probably weren’t thinking about any of these products the day before.</p>
+      <p>Something happened that gave you a reason to look for them.</p>
+      <p>At Hustlers Labs, we see this as a useful starting point when exploring brand positioning and developing marketing strategies.</p>
+      <p>Understanding what triggers demand can help us decide which messages are worth communicating in the first place.</p>
+      <h2>What Makes Someone Look for a Product?</h2>
+      <p>Imagine you’re building a decentralised lending protocol.</p>
+      <p>Your target audience might consist of crypto investors, traders and DeFi users.</p>
+      <p>But what actually triggers them to look for a lending platform?</p>
+      <ul>
+        <li>They need liquidity without selling their Bitcoin.</li>
+        <li>They have idle stablecoins and want to generate yield.</li>
+        <li>Their existing lending platform has reduced its interest rates.</li>
+        <li>They need access to capital outside traditional banking.</li>
+        <li>They want to diversify where they deploy their assets.</li>
+      </ul>
+      <p>Each of these represents a different buying moment.</p>
+      <p>Someone looking to generate yield on idle stablecoins may have little interest in borrowing against their Bitcoin, yet both could become users of the same protocol.</p>
+      <p>This has practical implications for how a business communicates its product.</p>
+      <p>Rather than relying on a single message about security, innovation or decentralisation, a team could develop different campaigns around the specific situations its potential users experience.</p>
+      <p>The product remains the same, but the reason for using it changes.</p>
+      <h2>Building Familiarity Before Demand Exists</h2>
+      <p>Marketing efforts in Web3 often revolve around major announcements, from token launches and funding rounds to partnerships and product releases.</p>
+      <p>But what happens between those announcements?</p>
+      <p>Consider a crypto payment platform.</p>
+      <p>Instead of exclusively promoting transaction speeds and supported networks, its ongoing content could explore everyday situations such as:</p>
+      <ul>
+        <li>Travelling overseas without paying excessive foreign exchange fees.</li>
+        <li>Paying international contractors.</li>
+        <li>Receiving freelance income in stablecoins.</li>
+        <li>Making everyday purchases using digital assets.</li>
+      </ul>
+      <p>Each creates an opportunity to associate the brand with a relevant buying situation.</p>
+      <p>The idea is to build these associations consistently, even when the audience isn’t actively looking for a payment solution.</p>
+      <p>When the need eventually arises, there is a better chance the brand will already be familiar.</p>
+      <h2>A 10-Minute Exercise for Your Marketing Team</h2>
+      <p>A simple way to explore Category Entry Points is to identify five situations that could trigger someone to look for your product.</p>
+      <p>Write them from the customer’s perspective rather than the company’s.</p>
+      <p>For example, if you’re building a tokenisation platform:</p>
+      <ul>
+        <li>I want to raise capital without relying entirely on traditional financing.</li>
+        <li>I want to make my real estate assets accessible to more investors.</li>
+        <li>I need a more efficient way to manage investor ownership.</li>
+        <li>I want to explore new distribution channels for my financial products.</li>
+        <li>I need to digitise an existing asset portfolio.</li>
+      </ul>
+      <p>Once you’ve identified these five buying moments, review your existing marketing activities against them.</p>
+      <p><strong>Website:</strong> Can potential customers immediately recognise how your product addresses their needs?</p>
+      <p><strong>Content:</strong> Are you answering the questions customers have when these situations arise?</p>
+      <p><strong>Campaigns:</strong> Are your advertisements communicating relevant use cases or simply promoting product features?</p>
+      <p><strong>Customer research:</strong> Do actual enquiries, conversations and usage data support these buying moments?</p>
+      <p>You may discover that your most heavily promoted features are not necessarily what motivates customers to seek out your product.</p>
+      <p>That gap is worth exploring.</p>
+      <p>Start with the buying moments that appear most frequently in customer conversations and build dedicated messaging, content and landing pages around them.</p>
+      <h2>Looking Beyond Impressions</h2>
+      <p>Impressions tell us how many times our content was seen, but they don’t necessarily tell us what people remember about our brand.</p>
+      <p>A useful additional measure is to understand which buying situations people associate with your business.</p>
+      <p>For example, a payment platform could periodically ask potential customers which brands come to mind when they need to send money overseas or pay an international contractor.</p>
+      <p>Comparing these responses over time can help a marketing team understand whether its messaging is building the intended brand associations.</p>
+      <p>This gives us another way to evaluate marketing effectiveness alongside reach, engagement and customer acquisition.</p>
+      <h2>A Few Closing Thoughts</h2>
+      <p>What I particularly like about Category Entry Points is that the concept encourages us to look at marketing from the customer’s perspective.</p>
+      <p>Demographics help us understand who we are communicating with.</p>
+      <p>Category Entry Points help us understand when and why our product becomes relevant to them.</p>
+      <p>Both have their place in a well-rounded marketing strategy.</p>
+      <p>If there’s one thing worth taking away from this article, it’s the exercise of identifying five buying moments and comparing them against your current marketing strategy.</p>
+      <p>How many of those situations are reflected in your website, content and campaigns?</p>
+      <p>And how many are you currently overlooking?</p>
+      <p>The answers could reveal opportunities that are already sitting within your existing market.</p>
+    </div>
+
+    <aside class="article-cta" aria-labelledby="cta-heading">
+      <div class="article-cta-label">Work with us</div>
+      <h2 id="cta-heading">Want a second pair of eyes on your growth?</h2>
+      <p>If you are planning your next launch or reviewing what is already running, we are happy to talk it through. No pitch deck, just an honest conversation.</p>
+      <div class="article-cta-actions">
+        <a href="https://calendly.com/hustlerslabs/30min" class="article-cta-btn primary" target="_blank" rel="noopener">Book a 30 min call &#8599;</a>
+        <a href="/#contact" class="article-cta-btn secondary">Contact us</a>
+      </div>
+    </aside>
+    <nav class="related-posts" aria-labelledby="related-heading">
+      <h2 class="related-label" id="related-heading">Related reading</h2>
+      <ul>
+      <li><a href="/blog/how-to-position-your-project-so-it-does-not-sound-like-every-other-one"><span>How to Position Your Project So It Does Not Sound Like Every Other One</span><span class="related-arrow" aria-hidden="true">&#8594;</span></a></li>
+      <li><a href="/blog/why-most-web3-projects-fail-at-distribution"><span>Why Most Web3 Projects Fail at Distribution Before They Fail at Product</span><span class="related-arrow" aria-hidden="true">&#8594;</span></a></li>
+      <li><a href="/blog/is-x-still-the-best-place-for-web3-awareness-2026"><span>Is X Still the Best Place for Web3 Awareness in 2026?</span><span class="related-arrow" aria-hidden="true">&#8594;</span></a></li>
+      </ul>
+    </nav>
+    <div class="article-footer">
+      <button class="like-btn" id="like-btn"><i class="ti ti-heart" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" /></svg></i> <span id="like-count">0</span> Likes</button>
+      <button class="share-btn" id="share-btn"><i class="ti ti-brand-x" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 4l11.733 16h4.267l-11.733 -16l-4.267 0" /><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" /></svg></i> Share on X</button>
+      <a href="/blog" class="back-link">← All articles</a>
+    </div>
+  </div>
+  <footer class="hl-footer">
+    <div class="hl-footer-logo">2026 Hustlers Labs</div>
+    <div class="hl-footer-links">
+      <a href="https://x.com/HustlersLabs" target="_blank" rel="noopener">Twitter</a>
+      <div class="hl-footer-dot"></div>
+      <a href="https://t.me/hustlerslabs" target="_blank" rel="noopener">Telegram</a>
+      <div class="hl-footer-dot"></div>
+      <a href="/blog">Blog</a>
+    </div>
+  </footer>
+
+<script>
+function initLikeShare(articleId, articleTitle, articleUrl) {
+  var btn = document.getElementById('like-btn');
+  var count = document.getElementById('like-count');
+  var key = 'likes_' + articleId;
+  var likes = parseInt(localStorage.getItem(key) || '0');
+  count.textContent = likes;
+  btn.addEventListener('click', function() {
+    likes++;
+    localStorage.setItem(key, likes);
+    count.textContent = likes;
+    btn.classList.add('liked');
+    btn.textContent = 'Liked';
+    setTimeout(function() {
+      btn.textContent = likes + ' Likes';
+      btn.classList.remove('liked');
+    }, 800);
+  });
+  var shareBtn = document.getElementById('share-btn');
+  shareBtn.addEventListener('click', function() {
+    var text = encodeURIComponent(articleTitle + ' via @HustlersLabs');
+    var url = encodeURIComponent(articleUrl);
+    window.open('https://twitter.com/intent/tweet?text=' + text + '&url=' + url, '_blank');
+  });
+}
+</script>
+
+<script>
+initLikeShare('article6', 'Understanding Category Entry Points: How Buying Moments Shape Brand Recall', 'https://www.hustlerslabs.com/blog/understanding-category-entry-points');
+</script>
+</body>
+</html>
